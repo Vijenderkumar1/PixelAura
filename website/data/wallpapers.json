@@ -21247,5 +21247,50 @@
         "download": "assets/images/generated/retro_4437.webp",
         "provider": "",
         "date": "2026-12-01 16:21:20"
+    },
+    {
+        "id": 4441,
+        "title": "Pastel 4441",
+        "category": "Pastel",
+        "image": "assets/images/generated/pastel_4441.webp",
+        "download": "assets/images/generated/pastel_4441.webp",
+        "provider": "",
+        "date": "2026-12-02 21:49:03"
+    },
+    {
+        "id": 4447,
+        "title": "Aurora 4447",
+        "category": "Aurora",
+        "image": "assets/images/generated/aurora_4447.webp",
+        "download": "assets/images/generated/aurora_4447.webp",
+        "provider": "",
+        "date": "2026-12-02 21:49:03"
+    },
+    {
+        "id": 4453,
+        "title": "3D Render 4453",
+        "category": "3D Render",
+        "image": "assets/images/generated/3d_render_4453.webp",
+        "download": "assets/images/generated/3d_render_4453.webp",
+        "provider": "",
+        "date": "2026-12-02 21:49:03"
+    },
+    {
+        "id": 4459,
+        "title": "Krishna 4459",
+        "category": "Krishna",
+        "image": "assets/images/generated/krishna_4459.webp",
+        "download": "assets/images/generated/krishna_4459.webp",
+        "provider": "",
+        "date": "2026-12-02 21:49:03"
+    },
+    {
+        "id": 4465,
+        "title": "AMOLED 4465",
+        "category": "AMOLED",
+        "image": "assets/images/generated/amoled_4465.webp",
+        "download": "assets/images/generated/amoled_4465.webp",
+        "provider": "",
+        "date": "2026-12-02 21:49:03"
     }
 ]
