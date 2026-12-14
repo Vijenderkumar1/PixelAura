@@ -21625,5 +21625,41 @@
         "download": "assets/images/generated/abstract_4754.webp",
         "provider": "",
         "date": "2026-12-13 13:41:31"
+    },
+    {
+        "id": 4777,
+        "title": "Architecture 4777",
+        "category": "Architecture",
+        "image": "assets/images/generated/architecture_4777.webp",
+        "download": "assets/images/generated/architecture_4777.webp",
+        "provider": "",
+        "date": "2026-12-14 14:38:28"
+    },
+    {
+        "id": 4784,
+        "title": "Retro 4784",
+        "category": "Retro",
+        "image": "assets/images/generated/retro_4784.webp",
+        "download": "assets/images/generated/retro_4784.webp",
+        "provider": "",
+        "date": "2026-12-14 14:38:28"
+    },
+    {
+        "id": 4791,
+        "title": "Pastel 4791",
+        "category": "Pastel",
+        "image": "assets/images/generated/pastel_4791.webp",
+        "download": "assets/images/generated/pastel_4791.webp",
+        "provider": "",
+        "date": "2026-12-14 14:38:28"
+    },
+    {
+        "id": 4798,
+        "title": "Aurora 4798",
+        "category": "Aurora",
+        "image": "assets/images/generated/aurora_4798.webp",
+        "download": "assets/images/generated/aurora_4798.webp",
+        "provider": "",
+        "date": "2026-12-14 14:38:28"
     }
 ]
