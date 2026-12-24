@@ -21967,5 +21967,41 @@
         "download": "assets/images/generated/amoled_5068.webp",
         "provider": "",
         "date": "2026-12-23 06:21:47"
+    },
+    {
+        "id": 5077,
+        "title": "Nature 5077",
+        "category": "Nature",
+        "image": "assets/images/generated/nature_5077.webp",
+        "download": "assets/images/generated/nature_5077.webp",
+        "provider": "",
+        "date": "2026-12-24 06:30:19"
+    },
+    {
+        "id": 5084,
+        "title": "Cyberpunk 5084",
+        "category": "Cyberpunk",
+        "image": "assets/images/generated/cyberpunk_5084.webp",
+        "download": "assets/images/generated/cyberpunk_5084.webp",
+        "provider": "",
+        "date": "2026-12-24 06:30:19"
+    },
+    {
+        "id": 5091,
+        "title": "Minimal 5091",
+        "category": "Minimal",
+        "image": "assets/images/generated/minimal_5091.webp",
+        "download": "assets/images/generated/minimal_5091.webp",
+        "provider": "",
+        "date": "2026-12-24 06:30:19"
+    },
+    {
+        "id": 5098,
+        "title": "Fantasy 5098",
+        "category": "Fantasy",
+        "image": "assets/images/generated/fantasy_5098.webp",
+        "download": "assets/images/generated/fantasy_5098.webp",
+        "provider": "",
+        "date": "2026-12-24 06:30:19"
     }
 ]
