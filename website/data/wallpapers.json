@@ -22093,5 +22093,41 @@
         "download": "assets/images/generated/architecture_5159.webp",
         "provider": "",
         "date": "2026-12-26 06:22:13"
+    },
+    {
+        "id": 5161,
+        "title": "Retro 5161",
+        "category": "Retro",
+        "image": "assets/images/generated/retro_5161.webp",
+        "download": "assets/images/generated/retro_5161.webp",
+        "provider": "",
+        "date": "2026-12-27 06:12:20"
+    },
+    {
+        "id": 5168,
+        "title": "Pastel 5168",
+        "category": "Pastel",
+        "image": "assets/images/generated/pastel_5168.webp",
+        "download": "assets/images/generated/pastel_5168.webp",
+        "provider": "",
+        "date": "2026-12-27 06:12:20"
+    },
+    {
+        "id": 5175,
+        "title": "Aurora 5175",
+        "category": "Aurora",
+        "image": "assets/images/generated/aurora_5175.webp",
+        "download": "assets/images/generated/aurora_5175.webp",
+        "provider": "",
+        "date": "2026-12-27 06:12:20"
+    },
+    {
+        "id": 5188,
+        "title": "Krishna 5188",
+        "category": "Krishna",
+        "image": "assets/images/generated/krishna_5188.webp",
+        "download": "assets/images/generated/krishna_5188.webp",
+        "provider": "",
+        "date": "2026-12-27 06:12:20"
     }
 ]
