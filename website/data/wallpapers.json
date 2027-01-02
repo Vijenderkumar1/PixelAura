@@ -22336,5 +22336,50 @@
         "download": "assets/images/generated/cyberpunk_5335.webp",
         "provider": "",
         "date": "2027-01-01 07:23:47"
+    },
+    {
+        "id": 5341,
+        "title": "Minimal 5341",
+        "category": "Minimal",
+        "image": "assets/images/generated/minimal_5341.webp",
+        "download": "assets/images/generated/minimal_5341.webp",
+        "provider": "",
+        "date": "2027-01-02 06:54:14"
+    },
+    {
+        "id": 5348,
+        "title": "Fantasy 5348",
+        "category": "Fantasy",
+        "image": "assets/images/generated/fantasy_5348.webp",
+        "download": "assets/images/generated/fantasy_5348.webp",
+        "provider": "",
+        "date": "2027-01-02 06:54:14"
+    },
+    {
+        "id": 5354,
+        "title": "Ocean 5354",
+        "category": "Ocean",
+        "image": "assets/images/generated/ocean_5354.webp",
+        "download": "assets/images/generated/ocean_5354.webp",
+        "provider": "",
+        "date": "2027-01-02 06:54:14"
+    },
+    {
+        "id": 5360,
+        "title": "Galaxy 5360",
+        "category": "Galaxy",
+        "image": "assets/images/generated/galaxy_5360.webp",
+        "download": "assets/images/generated/galaxy_5360.webp",
+        "provider": "",
+        "date": "2027-01-02 06:54:14"
+    },
+    {
+        "id": 5367,
+        "title": "Cars 5367",
+        "category": "Cars",
+        "image": "assets/images/generated/cars_5367.webp",
+        "download": "assets/images/generated/cars_5367.webp",
+        "provider": "",
+        "date": "2027-01-02 06:54:14"
     }
 ]
